@@ -1,0 +1,32 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0a7f66;
+}
+.category {
+  padding: 6px;
+  margin-left: 20px;
+}
+.nav-links a {
+  margin: 0 10px;
+  color: #444;
+  text-decoration: none;
+}
+.nav-buttons .btn {
+  margin-left: 10px;
+  padding: 6px 14px;
+  border: none;
+  cursor: pointer;
+}
+.nav-buttons .seller {
+  background: #0a7f66;
+  color: #fff;
+}

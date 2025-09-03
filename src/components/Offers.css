@@ -1,0 +1,23 @@
+.offers {
+  display: flex;
+  gap: 15px;
+  margin: 40px;
+}
+.offer-card {
+  flex: 1;
+  padding: 30px;
+  border-radius: 10px;
+  color: white;
+}
+.offer-card button {
+  margin-top: 10px;
+  background: white;
+  color: #333;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.blue { background: #4aa3f0; }
+.green { background: #3cb371; }
+.pink { background: #d87093; }
